@@ -6,7 +6,7 @@
 <p><br></p>
 
 
-![Computer Vision](https://raw.githubusercontent.com/ZeinAlHaffei/zeinalhaffei/main/assets/4.webp)
+![Computer Vision](https://raw.githubusercontent.com/ZeinAlHaffei/zeinalhaffei/main/assets/cv.jpeg)
 
 
 Computer Vision and AI Engineer with 5+ years of hands-on experience in image processing, deep learning, real-time vision systems, and embedded applications.
