@@ -1,13 +1,13 @@
+
+
+<h2 align="center">Teaching machines to see, understand, and track the world in motion</h1>
+
+
+<p><br></p>
+
+
 ![Computer Vision](https://raw.githubusercontent.com/ZeinAlHaffei/zeinalhaffei/main/assets/4.webp)
 
-
-# Hi, I'm Zein Al Haffei 👋
-
-### Computer Vision & AI Engineer
-
-*Teaching machines to see, understand, and track the world in motion.*
-
-## About Me
 
 Computer Vision and AI Engineer with 5+ years of hands-on experience in image processing, deep learning, real-time vision systems, and embedded applications.
 
@@ -50,12 +50,7 @@ Computer vision pipeline for football player segmentation, multi-object tracking
 
 **Technologies:** Python, YOLO, DeepSORT, OpenCV
 
+
 ## Engineering Interests
 
 Industrial AI | Robotics | Sports Analytics | Intelligent Automation | Edge AI | Autonomous Systems
-
-## Connect With Me
-
-- Based in Essen, Germany
-- Open to Computer Vision and AI Engineering opportunities
-
