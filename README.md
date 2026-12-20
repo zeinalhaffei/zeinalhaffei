@@ -15,14 +15,18 @@ I focus on developing intelligent, efficient, and practical solutions for indust
 
 ## Technical Skills
 
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat&logo=nvidia&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-3776AB?style=flat&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-3776AB?style=flat&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-3776AB?style=flat&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-3776AB?style=flat&logo=numpy&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-3776AB?style=flat&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-3776AB?style=flat&logo=git&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-3776AB?style=flat&logo=nvidia&logoColor=white)
+
+
+
 
 ## Areas of Expertise
 
